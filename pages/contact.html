@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact us</title>
+</head>
+<body>
+  <h1>Contact us</h1>
+
+  <form action="/contact" method="post">
+
+    <label for="name">Name:</label>
+    <input id="name" type="text" required>
+
+    <label for="email">Email:</label>
+    <input id="email" type="email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message"></textarea>
+
+    <label for="topic">Topic:</label>
+    <select id="topic">
+      <option>General enquiry</option>
+      <option>Support</option>
+      <option>Feedback</option>
+    </select>
+
+    <button type="submit">Send</button>
+
+  </form>
+</body>
+</html>
